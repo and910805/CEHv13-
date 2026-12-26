@@ -1,9 +1,15 @@
+# CEH v13｜個人課程複習筆記
 
+這份筆記整理我準備 CEH v13 時的上課內容與複習重點。各章的工具名稱、版本與重點標記反映當時的學習進度，並非官方考綱或出題保證。
 
+## 從哪裡讀起
 
-[TOC]
+- 想知道怎麼安排時間，可以先讀[我在 2025 年 7 月的應試心得](https://github.com/and910805/CEH-V13-)。
+- 想自己出題練習，可以參考 [LINE 測驗機器人](https://github.com/and910805/CEH-robot) 的自製題目範例。
+- 想延伸到日誌判讀和調查紀錄，可讀[資安課程筆記](https://github.com/and910805/dfir-course-notes-public)。
 
-# CEH v13 筆記（持續更新中）
+複習時，我把名詞拆成三個問題來看。一項風險會影響哪些資產？維運人員能從哪裡觀察到異常？哪些控制措施能降低風險？課堂實作僅限獲得明確授權的教學環境。
+
 ## 學習資源
 https://ceh.cagy.org/
 
@@ -14,9 +20,9 @@ https://hackmd.io/@7ZcmfE2ETz-ntel2Ma6uTg/rJvhYym62
 
 ## 01 - Introduction to Ethical Hacking
 
-### 常見資安法規（考試至少會出一題）
+### 常見資安標準與法規
 - **ISO/IEC 27001**：資訊安全管理系統標準
-- **PCI DSS**：支付卡產業資料安全標準（常考！）
+- **PCI DSS**：支付卡產業資料安全標準
 - **HIPAA**：美國醫療資訊保護法案
 - **SOX**：美國薩班斯-奧克斯利法案，針對企業財報誠信
 - **FISMA**：美國聯邦資訊安全管理法
@@ -97,7 +103,7 @@ https://hackmd.io/@7ZcmfE2ETz-ntel2Ma6uTg/rJvhYym62
 - 識別風險、評估風險、緩解風險、監控風險
 
 ### Cyber Threat Intelligence（CTI）
-- **必考重點！**
+- **我的複習重點**
 - 分類層級：
   - Strategic（戰略層級）：政府政策、長期策略
   - Tactical（戰術層級）：攻擊手法、威脅趨勢
@@ -1071,11 +1077,3 @@ dig -x ip
 - **定期強制重新登入（Re-authentication）** 🔄
 
 ---
-
-
-
-
-
-
-
-
